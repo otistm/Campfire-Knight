@@ -1,0 +1,56 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build and Distribution
+dist/
+build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log
+logs/
+
+# Environment Variables
+.env
+.env.local
+
+# Dependencies (uncomment if using package managers)
+# node_modules/
+# __pycache__/
+# *.pyc
+# venv/
+# .venv/
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# User directories (Windows)
+AppData/
+Contacts/
+Documents/
+Downloads/
+Favorites/
+Links/
+Music/
+OneDrive/
+Pictures/
+Videos/
+NTUSER.*
+ntuser.*
+*.regtrans-ms
+
